@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+mysql-connector-python
+chromadb
+langchain-groq
+langchain-core
+langchain-huggingface
+sentence-transformers
+pdfplumber
+python-dotenv
+python-multipart

@@ -1,0 +1,17 @@
+# Python
+backend/.env
+backend/__pycache__/
+*.pyc
+
+# ChromaDB
+backend/chroma_store/
+
+# Node
+frontend/node_modules/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
